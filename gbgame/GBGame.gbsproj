@@ -1,8 +1,8 @@
 {
   "_resourceType": "project",
-  "name": "GBGame",
+  "name": "Dinamo: Orbital Breach",
   "author": "william",
-  "notes": "",
+  "notes": "160x144 monochrome micro-Metroidvania for Game Boy, Analogue Pocket, and Steam Deck",
   "_version": "4.2.0",
   "_release": "10"
 }
