@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "22222222-2222-4222-8222-000000000001",
+  "name": "docking_hangar",
+  "symbol": "bg_docking_hangar",
+  "width": 32,
+  "height": 18,
+  "imageWidth": 256,
+  "imageHeight": 144,
+  "filename": "docking_hangar.png",
+  "tileColors": "",
+  "autoColor": false
+}

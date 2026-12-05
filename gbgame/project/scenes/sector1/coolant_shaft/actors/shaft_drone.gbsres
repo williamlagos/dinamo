@@ -1,0 +1,146 @@
+{
+  "_resourceType": "actor",
+  "id": "13a87296-0890-4bd7-b78b-ffdb55b91ce6",
+  "_index": 1,
+  "symbol": "actor_shaft_drone",
+  "prefabId": "",
+  "name": "Shaft Drone",
+  "x": 12,
+  "y": 13,
+  "frame": 0,
+  "animate": true,
+  "spriteSheetId": "954ffda3-81b7-40ea-a338-3b11ad4b75fb",
+  "paletteId": "",
+  "direction": "left",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "d761b816-5605-4ee8-bb36-50c4452b5e2c",
+      "command": "EVENT_CAMERA_SHAKE",
+      "args": {
+        "time": 0.25,
+        "magnitude": {
+          "type": "number",
+          "value": 4
+        }
+      }
+    },
+    {
+      "id": "f1b1b235-f4d4-4163-b48c-37864b57592b",
+      "command": "EVENT_PLAYER_BOUNCE",
+      "args": {
+        "height": "low"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "id": "cb05e326-0d28-404a-b0c2-21fa2663477b",
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": -5
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      }
+    },
+    {
+      "id": "69b4d322-64f1-46ce-b3bd-21e2ff0bd0ca",
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 5
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      }
+    }
+  ],
+  "hit1Script": [
+    {
+      "id": "1b711ff4-6197-46f8-bd61-92c2c960f401",
+      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "72394272-f74a-4635-b03b-bf09f63de5f8",
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "db90c98b-a12b-4131-8846-df92d11cfba4",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.35,
+        "wait": false
+      }
+    },
+    {
+      "id": "d9e080d0-8c47-4dbf-ab03-45f70f538393",
+      "command": "EVENT_ACTOR_SET_SPRITE",
+      "args": {
+        "actorId": "$self$",
+        "spriteSheetId": "493bdd1e-7e97-4911-b89a-c0677dfdcaaa"
+      }
+    },
+    {
+      "id": "edca28b3-8960-475c-bd77-8d1caad6a3c7",
+      "command": "EVENT_ACTOR_SET_ANIMATE",
+      "args": {
+        "actorId": "$self$",
+        "animate": true
+      }
+    },
+    {
+      "id": "ca23f614-04cf-4412-8803-530f14720860",
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.3
+        },
+        "frames": {
+          "type": "number",
+          "value": 18
+        }
+      }
+    },
+    {
+      "id": "fe8c8537-9af5-48db-b068-7f7552e188b5",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": []
+}

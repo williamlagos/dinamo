@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "22222222-2222-4222-8222-000000000002",
+  "name": "blaster_armory",
+  "symbol": "bg_blaster_armory",
+  "width": 32,
+  "height": 18,
+  "imageWidth": 256,
+  "imageHeight": 144,
+  "filename": "blaster_armory.png",
+  "tileColors": "",
+  "autoColor": false
+}

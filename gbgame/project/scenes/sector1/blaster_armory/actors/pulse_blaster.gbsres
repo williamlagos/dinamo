@@ -1,0 +1,91 @@
+{
+  "_resourceType": "actor",
+  "id": "c5d0d687-06b9-4925-a4b6-ccb9cf4fb6ec",
+  "_index": 0,
+  "symbol": "actor_pulse_blaster",
+  "prefabId": "",
+  "name": "Pulse Blaster",
+  "x": 11,
+  "y": 8,
+  "frame": 0,
+  "animate": true,
+  "spriteSheetId": "735c26e5-eee4-43ad-a668-a2ab93f84bd8",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "a153a920-901f-43af-b67c-90f3dd15c514",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "0",
+        "value": {
+          "type": "true"
+        }
+      }
+    },
+    {
+      "id": "467f5e89-998e-4eee-836c-ea077da5d700",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "tone",
+        "pitch": 5,
+        "frequency": 1200,
+        "duration": 0.3,
+        "wait": false
+      }
+    },
+    {
+      "id": "81ffc865-9908-4fe8-a28e-14bb992b37e6",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "ACQUIRED:\nPULSE BLASTER!",
+          "Press B to fire\nat drones and\nenergy gates."
+        ],
+        "avatarId": ""
+      }
+    },
+    {
+      "id": "41e82659-0bd5-47e0-9713-be17d7d73896",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "startScript": [
+    {
+      "id": "8f24545a-cd0a-4a5d-9b31-82bdb9b35f1e",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "0"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "d8b98bbd-d9bb-425c-ba63-7ba09ec38f62",
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

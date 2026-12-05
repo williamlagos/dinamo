@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "631d6332-197b-44a0-a95b-3934a26122e3",
+  "_index": 1,
+  "symbol": "trigger_hangar_to_loopback",
+  "prefabId": "",
+  "name": "To Loopback Airlock",
+  "x": 30,
+  "y": 4,
+  "width": 2,
+  "height": 4,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "4efbbf03-5cab-4ce4-bce0-cdb808be4245",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "11111111-1111-4111-8111-000000000004",
+        "x": {
+          "type": "number",
+          "value": 3
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "right",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

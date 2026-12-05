@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "22222222-2222-4222-8222-000000000004",
+  "name": "loopback_airlock",
+  "symbol": "bg_loopback_airlock",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "loopback_airlock.png",
+  "tileColors": "",
+  "autoColor": false
+}

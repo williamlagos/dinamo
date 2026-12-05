@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "0144738e-911a-4fa1-a611-0e279dbc9117",
+  "_index": 0,
+  "symbol": "trigger_armory_to_hangar",
+  "prefabId": "",
+  "name": "To Docking Hangar",
+  "x": 0,
+  "y": 12,
+  "width": 2,
+  "height": 4,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "4f536468-87a2-41a9-95f8-9e12c329ebc7",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "11111111-1111-4111-8111-000000000001",
+        "x": {
+          "type": "number",
+          "value": 27
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "left",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

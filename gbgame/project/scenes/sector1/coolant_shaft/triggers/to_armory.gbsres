@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "6e7670eb-6bc7-428e-93c7-cd392a8ba715",
+  "_index": 0,
+  "symbol": "trigger_shaft_to_armory",
+  "prefabId": "",
+  "name": "To Blaster Armory",
+  "x": 0,
+  "y": 26,
+  "width": 2,
+  "height": 4,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "d9b627dc-8f5c-4008-bd50-21c9fde9b79a",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "11111111-1111-4111-8111-000000000002",
+        "x": {
+          "type": "number",
+          "value": 27
+        },
+        "y": {
+          "type": "number",
+          "value": 14
+        },
+        "direction": "left",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

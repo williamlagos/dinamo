@@ -1,0 +1,33 @@
+{
+  "_resourceType": "trigger",
+  "id": "0070e28a-b845-41f1-963e-a800c40b29a0",
+  "_index": 1,
+  "symbol": "trigger_armory_to_shaft",
+  "prefabId": "",
+  "name": "To Coolant Shaft",
+  "x": 30,
+  "y": 12,
+  "width": 2,
+  "height": 4,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "9a815bc6-444b-4833-b446-4d6f492af6ee",
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "11111111-1111-4111-8111-000000000003",
+        "x": {
+          "type": "number",
+          "value": 3
+        },
+        "y": {
+          "type": "number",
+          "value": 28
+        },
+        "direction": "right",
+        "fadeSpeed": "2"
+      }
+    }
+  ],
+  "leaveScript": []
+}

@@ -1,0 +1,185 @@
+{
+  "_resourceType": "actor",
+  "id": "4d8f782c-8793-484d-b27b-2cf3a798f205",
+  "_index": 1,
+  "symbol": "actor_armory_drone",
+  "prefabId": "",
+  "name": "Patrol Drone",
+  "x": 19,
+  "y": 14,
+  "frame": 0,
+  "animate": true,
+  "spriteSheetId": "b4845aec-11e3-475b-8a9a-0a01b920c710",
+  "paletteId": "",
+  "direction": "left",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "1",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "e42a7174-c08d-493e-bdcf-ccfb896bc622",
+      "command": "EVENT_CAMERA_SHAKE",
+      "args": {
+        "time": 0.25,
+        "magnitude": {
+          "type": "number",
+          "value": 4
+        }
+      }
+    },
+    {
+      "id": "df1c85d0-5550-4bc8-98a4-3cfe48c8ea98",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.25,
+        "wait": false
+      }
+    },
+    {
+      "id": "9baf35bb-4fef-4f93-a12c-f2c8d05e8c52",
+      "command": "EVENT_PLAYER_BOUNCE",
+      "args": {
+        "height": "low"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [
+    {
+      "id": "540f9ee1-336e-4207-bad0-25097931a07f",
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": -4
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      }
+    },
+    {
+      "id": "e525cd28-d062-4c54-82ae-70090a39ec00",
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.4
+        },
+        "frames": {
+          "type": "number",
+          "value": 24
+        }
+      }
+    },
+    {
+      "id": "71268fcd-68b3-4c9f-b7f8-07fbe1ff8fa5",
+      "command": "EVENT_ACTOR_MOVE_RELATIVE",
+      "args": {
+        "actorId": "$self$",
+        "x": {
+          "type": "number",
+          "value": 4
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "moveType": "horizontal",
+        "useCollisions": false,
+        "collideWith": []
+      }
+    },
+    {
+      "id": "fe95aa22-c7bf-4984-a07b-c87125c52492",
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.4
+        },
+        "frames": {
+          "type": "number",
+          "value": 24
+        }
+      }
+    }
+  ],
+  "hit1Script": [
+    {
+      "id": "16446110-5929-4cf4-a451-55251ed32d92",
+      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "b89aa08f-9c02-4342-833f-d33cae818f85",
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "5b1c5c17-7608-45b9-9faa-17b1eec4f800",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.35,
+        "wait": false
+      }
+    },
+    {
+      "id": "c486114d-209e-409a-90b3-e63f3e86b88f",
+      "command": "EVENT_ACTOR_SET_SPRITE",
+      "args": {
+        "actorId": "$self$",
+        "spriteSheetId": "493bdd1e-7e97-4911-b89a-c0677dfdcaaa"
+      }
+    },
+    {
+      "id": "761943f2-7cd1-489e-90c2-c929c4124d05",
+      "command": "EVENT_ACTOR_SET_ANIMATE",
+      "args": {
+        "actorId": "$self$",
+        "animate": true
+      }
+    },
+    {
+      "id": "6a8c1e25-b488-4b31-892c-8c9317c8a355",
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.3
+        },
+        "frames": {
+          "type": "number",
+          "value": 18
+        }
+      }
+    },
+    {
+      "id": "e280b2f5-5b77-4620-b224-9a1a6f22b59d",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": []
+}

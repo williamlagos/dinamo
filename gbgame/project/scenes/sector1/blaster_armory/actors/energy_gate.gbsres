@@ -1,0 +1,133 @@
+{
+  "_resourceType": "actor",
+  "id": "665db20c-e9ca-4235-a075-eb4c9ade9b03",
+  "_index": 2,
+  "symbol": "actor_energy_gate",
+  "prefabId": "",
+  "name": "Energy Gate",
+  "x": 26,
+  "y": 14,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "058c0142-0c1e-4762-b5ac-e085d84fc734",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "2",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "5145220a-a82b-49bc-b35a-a30b0298e3f3",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "ENERGY GATE\nBlast with the\nPulse Blaster (B).",
+        "avatarId": ""
+      }
+    }
+  ],
+  "startScript": [
+    {
+      "id": "4f673620-267c-4298-a0b0-d2f063131746",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "4"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "81f761e9-1120-4b58-90a1-7332460af39a",
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [
+    {
+      "id": "7638b454-6100-43fa-a909-32e190b2cf7a",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "4",
+        "value": {
+          "type": "true"
+        }
+      }
+    },
+    {
+      "id": "e8304112-16c1-4e2a-bdbc-1a8f8f0515d2",
+      "command": "EVENT_ACTOR_COLLISIONS_DISABLE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "dde761d5-b13a-4960-874b-2d31d53cd563",
+      "command": "EVENT_ACTOR_STOP_UPDATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    },
+    {
+      "id": "655f0917-444b-40e2-ba2a-c012f9b7c133",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "crash",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.35,
+        "wait": false
+      }
+    },
+    {
+      "id": "a8498f80-8228-40d9-8b6a-bb2f90fa68df",
+      "command": "EVENT_ACTOR_SET_SPRITE",
+      "args": {
+        "actorId": "$self$",
+        "spriteSheetId": "493bdd1e-7e97-4911-b89a-c0677dfdcaaa"
+      }
+    },
+    {
+      "id": "61ed962d-acfe-4493-ace5-b5665eb9f490",
+      "command": "EVENT_ACTOR_SET_ANIMATE",
+      "args": {
+        "actorId": "$self$",
+        "animate": true
+      }
+    },
+    {
+      "id": "be9ecaea-c18e-47a6-ac71-d58f24d735f4",
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 0.3
+        },
+        "frames": {
+          "type": "number",
+          "value": 18
+        }
+      }
+    },
+    {
+      "id": "68502d5a-a9ab-4a3d-a61e-63ba7c51ed58",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "hit2Script": [],
+  "hit3Script": []
+}

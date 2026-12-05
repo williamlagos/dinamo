@@ -1,0 +1,60 @@
+{
+  "_resourceType": "actor",
+  "id": "1d157e2f-b400-4538-8007-58bdf2a4e7f9",
+  "_index": 1,
+  "symbol": "actor_core_beacon",
+  "prefabId": "",
+  "name": "Core Beacon",
+  "x": 10,
+  "y": 14,
+  "frame": 0,
+  "animate": true,
+  "spriteSheetId": "94eb6557-0cfc-453e-8e1f-ddb191ac8536",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "7dc51f60-8937-4742-8791-571f9639dc9e",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "5",
+        "value": {
+          "type": "true"
+        }
+      }
+    },
+    {
+      "id": "1345c23b-787a-4988-aaa2-e6d03d0f14b2",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "tone",
+        "pitch": 6,
+        "frequency": 1800,
+        "duration": 0.4,
+        "wait": false
+      }
+    },
+    {
+      "id": "3f256db8-1ec1-4c2e-aeeb-76d2f986528e",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "CORE BEACON ONLINE!\nSector 1 Loop",
+          "West airlock drops\nstraight into the\nDocking Hangar!"
+        ],
+        "avatarId": ""
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

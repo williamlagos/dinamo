@@ -1,0 +1,39 @@
+{
+  "_resourceType": "scene",
+  "id": "11111111-1111-4111-8111-000000000001",
+  "_index": 2,
+  "type": "PLATFORM",
+  "name": "sector1/Docking Hangar",
+  "symbol": "scene_docking_hangar",
+  "x": 120,
+  "y": 420,
+  "width": 32,
+  "height": 18,
+  "backgroundId": "22222222-2222-4222-8222-000000000001",
+  "tilesetId": "",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 1,
+  "script": [
+    {
+      "id": "f6b61bae-5fd1-42bf-9419-1ab5e2ef66eb",
+      "command": "EVENT_CALL_CUSTOM_EVENT",
+      "args": {
+        "customEventId": "a02c8ee7-1478-4317-80d7-1c3fc9704e8d",
+        "__name": "Init Metroidvania"
+      }
+    },
+    {
+      "id": "7a1e1a98-bdc4-4e45-9b4d-fd4c103e4d93",
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "46f8a9fd-46ca-4fbf-944c-4f981c7f3bde",
+        "loop": true
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "0f42+001c+0f4+001c+0f4+001e+0f2+001e+0f2+001e+0f2+001e+0f2+0010+014+0fc+001c+0f4+001c+0f4+001c+0f4+00a+015+00f+0f2+001e+0f2+001e+0f2+001e+0f40+"
+}

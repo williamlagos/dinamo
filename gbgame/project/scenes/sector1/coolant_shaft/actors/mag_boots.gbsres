@@ -1,0 +1,102 @@
+{
+  "_resourceType": "actor",
+  "id": "8d3e0feb-fd02-43e6-85fb-fdf5fba3c70b",
+  "_index": 0,
+  "symbol": "actor_mag_boots",
+  "prefabId": "",
+  "name": "Mag-Boots",
+  "x": 13,
+  "y": 19,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "d4206af4-4d12-4cfd-a4a8-faa11d4aff34",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "e0ce6488-ec29-4070-8b01-c42632169e18",
+      "command": "EVENT_SET_VALUE",
+      "args": {
+        "variable": "1",
+        "value": {
+          "type": "true"
+        }
+      }
+    },
+    {
+      "id": "4c3db56f-e162-45b8-9c0f-5f14cb83a089",
+      "command": "EVENT_ENGINE_FIELD_SET",
+      "args": {
+        "engineFieldKey": "plat_extra_jumps",
+        "value": {
+          "type": "number",
+          "value": 1
+        }
+      }
+    },
+    {
+      "id": "a2fc2501-c2b1-40db-841c-74fbd5341b23",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "tone",
+        "pitch": 6,
+        "frequency": 1500,
+        "duration": 0.35,
+        "wait": false
+      }
+    },
+    {
+      "id": "5e82f803-be4c-4138-9235-29444e464989",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": [
+          "ACQUIRED:\nMAG-BOOTS!",
+          "Press A in mid-air\nto Double Jump up\nthe Coolant Shaft."
+        ],
+        "avatarId": ""
+      }
+    },
+    {
+      "id": "91f81294-8709-46aa-b748-b4a8673c7d63",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "startScript": [
+    {
+      "id": "ed5dd5b2-9c9f-4f0f-9df2-1ff42d06a14e",
+      "command": "EVENT_IF",
+      "args": {
+        "condition": {
+          "type": "variable",
+          "value": "1"
+        },
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "id": "3f447e79-aacc-419b-98ca-ff1eb07b3df5",
+            "command": "EVENT_ACTOR_DEACTIVATE",
+            "args": {
+              "actorId": "$self$"
+            }
+          }
+        ],
+        "false": []
+      }
+    }
+  ],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

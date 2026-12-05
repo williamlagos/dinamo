@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "22222222-2222-4222-8222-000000000003",
+  "name": "coolant_shaft",
+  "symbol": "bg_coolant_shaft",
+  "width": 20,
+  "height": 32,
+  "imageWidth": 160,
+  "imageHeight": 256,
+  "filename": "coolant_shaft.png",
+  "tileColors": "",
+  "autoColor": false
+}
