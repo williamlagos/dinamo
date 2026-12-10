@@ -1,15 +1,15 @@
 {
   "_resourceType": "scene",
   "id": "4912bee2-387a-472f-ae4f-6679b6149517",
-  "_index": 16,
+  "_index": 0,
   "type": "TOPDOWN",
   "name": "ui/Title Screen",
   "symbol": "scene_title_screen",
-  "x": 341,
-  "y": 76,
+  "x": 120,
+  "y": 40,
   "width": 20,
   "height": 18,
-  "backgroundId": "f047ff0e-58ad-49fc-bd2b-ec84fc1f7ab3",
+  "backgroundId": "22222222-2222-4222-8222-000000000005",
   "tilesetId": "",
   "paletteIds": [],
   "spritePaletteIds": [],
@@ -58,7 +58,7 @@
             "command": "EVENT_CHOICE",
             "args": {
               "variable": "L0",
-              "trueText": "Arcade Start",
+              "trueText": "New Mission",
               "falseText": "Continue"
             }
           },
@@ -80,16 +80,16 @@
                   "id": "a5dddc76-e5fe-424a-9b2b-1ad1834acefb",
                   "command": "EVENT_SWITCH_SCENE",
                   "args": {
-                    "sceneId": "6bcc8670-b44d-4892-a37a-77a35f5a7668",
+                    "sceneId": "11111111-1111-4111-8111-000000000001",
                     "x": {
                       "type": "number",
                       "value": 9
                     },
                     "y": {
                       "type": "number",
-                      "value": 16
+                      "value": 14
                     },
-                    "direction": "up",
+                    "direction": "right",
                     "fadeSpeed": "2"
                   }
                 }

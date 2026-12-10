@@ -1,61 +1,50 @@
 {
   "_resourceType": "script",
   "id": "a02c8ee7-1478-4317-80d7-1c3fc9704e8d",
-  "name": "common/Init Weapons",
+  "name": "common/Init Metroidvania",
   "symbol": "script_init_weapons",
-  "description": "Galaga Arcade Controls: A fires lasers UP, B fires dual rapid shot, Up/Down locked to bottom rank",
+  "description": "Orbital Breach Controls: A=Jump/Double-Jump (Mag-Boots), Down+A=Drop-Through, B=Pulse Blaster, Start=Status",
   "variables": {},
   "actors": {},
   "script": [
     {
-      "id": "72f90b54-19db-4794-9cdd-e89647b95af0",
-      "command": "EVENT_SET_INPUT_SCRIPT",
+      "id": "11111111-aaaa-4111-8111-000000000001",
+      "command": "EVENT_IF",
       "args": {
-        "input": [
-          "a"
-        ]
+        "condition": {
+          "type": "variable",
+          "value": "1"
+        },
+        "__collapseElse": false
       },
       "children": {
         "true": [
           {
-            "id": "c1f20109-7e45-42a1-a481-4ba7dc2bb189",
-            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "id": "11111111-aaaa-4111-8111-000000000002",
+            "command": "EVENT_ENGINE_FIELD_SET",
             "args": {
-              "type": "beep",
-              "pitch": 4,
-              "frequency": 1400,
-              "duration": 0.08,
-              "wait": false
+              "engineFieldKey": "plat_extra_jumps",
+              "value": {
+                "type": "number",
+                "value": 1
+              }
             }
-          },
+          }
+        ],
+        "false": [
           {
-            "id": "b5d82058-ed83-492e-ad43-a011d637d9e2",
-            "command": "EVENT_LAUNCH_PROJECTILE",
+            "id": "11111111-aaaa-4111-8111-000000000003",
+            "command": "EVENT_ENGINE_FIELD_SET",
             "args": {
-              "spriteSheetId": "ec0f660e-c420-43ee-9d1e-6d8e9f320213",
-              "actorId": "player",
-              "direction": "up",
-              "speed": 4,
-              "collisionGroup": "1",
-              "collisionMask": [
-                "1",
-                "2",
-                "3"
-              ],
-              "__collapse": false,
-              "animSpeed": 7,
-              "lifeTime": 1.2,
-              "directionType": "direction",
-              "angleVariable": "0",
-              "angle": 0,
-              "otherActorId": "$self$",
-              "loopAnim": true,
-              "destroyOnHit": true
+              "engineFieldKey": "plat_extra_jumps",
+              "value": {
+                "type": "number",
+                "value": 0
+              }
             }
           }
         ]
-      },
-      "__type": "event"
+      }
     },
     {
       "id": "836b2810-74bc-4185-b8ee-89a1ffcb2831",
@@ -63,75 +52,104 @@
       "args": {
         "input": [
           "b"
-        ]
+        ],
+        "override": true
       },
       "children": {
         "true": [
           {
-            "id": "fa290812-32b0-4591-b352-87063d91ae10",
-            "command": "EVENT_SOUND_PLAY_EFFECT",
+            "id": "11111111-aaaa-4111-8111-000000000004",
+            "command": "EVENT_IF",
             "args": {
-              "type": "tone",
-              "pitch": 5,
-              "frequency": 1800,
-              "duration": 0.1,
-              "wait": false
-            }
-          },
-          {
-            "id": "92dae610-85f2-4f51-b852-c98f8216d801",
-            "command": "EVENT_LAUNCH_PROJECTILE",
-            "args": {
-              "spriteSheetId": "ec0f660e-c420-43ee-9d1e-6d8e9f320213",
-              "actorId": "player",
-              "direction": "up",
-              "speed": 5,
-              "collisionGroup": "1",
-              "collisionMask": [
-                "1",
-                "2",
-                "3"
+              "condition": {
+                "type": "variable",
+                "value": "0"
+              },
+              "__collapseElse": true
+            },
+            "children": {
+              "true": [
+                {
+                  "id": "fa290812-32b0-4591-b352-87063d91ae10",
+                  "command": "EVENT_SOUND_PLAY_EFFECT",
+                  "args": {
+                    "type": "beep",
+                    "pitch": 5,
+                    "frequency": 1500,
+                    "duration": 0.08,
+                    "wait": false
+                  }
+                },
+                {
+                  "id": "92dae610-85f2-4f51-b852-c98f8216d801",
+                  "command": "EVENT_LAUNCH_PROJECTILE",
+                  "args": {
+                    "spriteSheetId": "ec0f660e-c420-43ee-9d1e-6d8e9f320213",
+                    "actorId": "player",
+                    "x": 0,
+                    "y": 0,
+                    "directionType": "actor",
+                    "otherActorId": "player",
+                    "direction": "right",
+                    "angle": 0,
+                    "angleVariable": "0",
+                    "targetActorId": "$self$",
+                    "initialOffset": 0,
+                    "speed": 4,
+                    "animSpeed": 7,
+                    "lifeTime": 0.9,
+                    "loopAnim": true,
+                    "destroyOnHit": true,
+                    "collisionGroup": "1",
+                    "collisionMask": [
+                      "1",
+                      "2",
+                      "3"
+                    ]
+                  }
+                }
               ],
-              "__collapse": false,
-              "animSpeed": 7,
-              "lifeTime": 1.2,
-              "directionType": "direction",
-              "angleVariable": "0",
-              "angle": 0,
-              "otherActorId": "$self$",
-              "loopAnim": true,
-              "destroyOnHit": true
+              "false": []
             }
           }
         ]
-      },
-      "__type": "event"
+      }
     },
     {
-      "id": "e2801481-9b11-482a-a532-61db7a052e41",
+      "id": "11111111-aaaa-4111-8111-000000000005",
       "command": "EVENT_SET_INPUT_SCRIPT",
       "args": {
         "input": [
-          "up"
-        ]
+          "start"
+        ],
+        "override": true
       },
       "children": {
-        "true": []
-      },
-      "__type": "event"
-    },
-    {
-      "id": "67412918-4b2a-4318-ba31-89d41f712952",
-      "command": "EVENT_SET_INPUT_SCRIPT",
-      "args": {
-        "input": [
-          "down"
+        "true": [
+          {
+            "id": "11111111-aaaa-4111-8111-000000000006",
+            "command": "EVENT_SCENE_PUSH_STATE",
+            "args": {}
+          },
+          {
+            "id": "11111111-aaaa-4111-8111-000000000007",
+            "command": "EVENT_SWITCH_SCENE",
+            "args": {
+              "sceneId": "fd223a5f-7148-4705-98a7-b0ef56cb5c74",
+              "x": {
+                "type": "number",
+                "value": 0
+              },
+              "y": {
+                "type": "number",
+                "value": 0
+              },
+              "direction": "",
+              "fadeSpeed": "2"
+            }
+          }
         ]
-      },
-      "children": {
-        "true": []
-      },
-      "__type": "event"
+      }
     }
   ]
 }

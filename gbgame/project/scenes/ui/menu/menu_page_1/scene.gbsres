@@ -1,12 +1,12 @@
 {
   "_resourceType": "scene",
   "id": "fd223a5f-7148-4705-98a7-b0ef56cb5c74",
-  "_index": 14,
+  "_index": 1,
   "type": "TOPDOWN",
-  "name": "ui/menu/Menu Page 1",
+  "name": "ui/Status Screen",
   "symbol": "scene_menu_page_1",
-  "x": 140,
-  "y": 269,
+  "x": 380,
+  "y": 40,
   "width": 20,
   "height": 18,
   "backgroundId": "93d8839f-c19c-4eb2-a386-b0bb77068521",
@@ -48,18 +48,8 @@
     },
     {
       "id": "868089ea-cc3b-415b-8035-76dfd7578842",
-      "command": "EVENT_SWITCH_SCENE",
+      "command": "EVENT_SCENE_POP_STATE",
       "args": {
-        "sceneId": "7ff8891e-d21c-4938-ba71-028a1964edf6",
-        "x": {
-          "type": "number",
-          "value": 0
-        },
-        "y": {
-          "type": "number",
-          "value": 0
-        },
-        "direction": "",
         "fadeSpeed": "2"
       }
     }

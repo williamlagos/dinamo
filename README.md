@@ -13,7 +13,7 @@ An authentic `160×144` retro **Game Boy**, **Analogue Pocket**, and **Steam Dec
 
 `dinamo` follows a **single-gameplay-codebase (Option A)** architecture—authoring the game once in GB Studio so it runs natively on **Game Boy**, **Analogue Pocket**, and **Steam Deck / PC**:
 
-1. **Canonical Game (`gbgame/`):** GB Studio project containing the existing Galaga space battle (`space/space_battle`) alongside `PLATFORM` / `caves/` / `parallax` foundations for the **Orbital Breach Micro-Metroidvania** (`docs/MICRO_METROIDVANIA.md`). Compiles to `.gb`, `.gbc`, and `.pocket` ROMs.
+1. **Canonical Game (`gbgame/`):** GB Studio 4.2.0+ project (`Dinamo: Orbital Breach`) implementing the 4-room **Sector 1 Micro-Metroidvania** vertical slice (`Docking Hangar` → `Blaster Armory` → `Coolant Shaft` → `Loopback Airlock`) with Save Pods, Pulse Blaster (`B`), and Mag-Boots Double-Jump (`A`). Compiles to `.gb`, `.gbc`, and `.pocket` ROMs.
 2. **Desktop & Steam Deck Runner (`desktop/`):** Native C/C++ + `SDL2` + MIT-licensed **SameBoy** core executing the `.gb`/`.pocket` ROM cleanly without faux bezels (`160×144` integer-scaled `5×` → `800×720` centered on Steam Deck `1280×800`), `59.73 Hz` hardware pacing, real-time APU stereo audio, `SDL_GameController` support, `.sav` persistence, and optional `elements` / Steamworks hooks.
 3. **Shared Retro Specs & Assets (`shared/`):** Canonical `16×16` sprites (`shared/assets/gb/`), palette definitions (`shared/palettes.json` — DMG Pea Green, Pocket Monochrome, GBC), and wave configs (`shared/waves.json`).
 
